@@ -30,8 +30,9 @@ Here I will describe things I will consider unique within the system and what da
 This model has unique ID and it has Email and Password to be authenticated.
 
 ## Membership Card
-This model has information about prepaid training sessions, conducted training sessions and an owner.
+This model has information about prepaid training sessions, remaining training sessions and an owner.
 
 ## Room
 This model describes physical rooms in Gym building where people can conduct training.
+This model also contains information about all training sessions that took place in it.
  
