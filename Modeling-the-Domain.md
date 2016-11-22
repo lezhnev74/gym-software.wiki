@@ -20,8 +20,8 @@ This object represents some range of dates. It is used in training sessions and 
 This object represents a concept of a training session. It has a client data and time boundaries.
 
 ## Report
-This object models the subset of training session which had taken place before the report has been created.
-It has date range and conducted sessions.
+This object models the subset of training sessions which had taken place before the report has been created.
+It has date range and rooms.
 
 # Entities
 Here I will describe things I will consider unique within the system and what data each of them has.
