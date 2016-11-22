@@ -19,7 +19,19 @@ This object represents some range of dates. It is used in training sessions and 
 ## Training Session
 This object represents a concept of a training session. It has a client, a room, and time boundaries.
 
+## Report
+This object models the subset of training session which had taken place before the report has been created.
+It has date range and conducted sessions.
+
 # Entities
 Here I will describe things I will consider unique within the system and what data each of them has.
 
-## 
+## Receptionist
+This model has unique ID and it has Email and Password to be authenticated.
+
+## Membership Card
+This model has information about prepaid training sessions, conducted training sessions and an owner.
+
+## Room
+This model describes physical rooms in Gym building where people can conduct training.
+ 
