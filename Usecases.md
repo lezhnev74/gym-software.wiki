@@ -26,6 +26,8 @@ If room won't be used anymore for conducting trainings, then receptionist will r
 ### As a receptionist I want to log a membership card usage (when a client starts a training session)
 When a Client comes to the Gym is is allowed to occupy the room by using his membership card. Each training session will reduce the balance of the card. If no sessions is left on the card then Client is not allowed to conduct a training session.
 
+Also each training has some attributes I want to track: which room was occupied and at which time.
+
 ## Reporting
 ### As a receptionist I want to download a monthly report (how much membership cards are added\expired\active and how much of capacity was loaded with work)
 To see how often each room was occupied by clients and how well the Gym's capacity are loaded with work Receptinists prints monthly reports.
