@@ -18,6 +18,7 @@ Receptionist can see all added cards and the state of each card (date of adding 
 ## Business capacities
 ### As a receptionist I want to add a room (business capacity) to the system
 There are few rooms in the building. Receptionist adds those room into the system for tracking it's usage and for later performance reporting for each room.
+Each room has a capacity by design (some rooms are dedicated to personal training and others are for a simultaneous training of many clients). 
 
 ### As a receptionist I want to remove a room from the system
 If room won't be used anymore for conducting trainings, then receptionist will remove it from the system.
@@ -27,6 +28,7 @@ If room won't be used anymore for conducting trainings, then receptionist will r
 When a Client comes to the Gym is is allowed to occupy the room by using his membership card. Each training session will reduce the balance of the card. If no sessions is left on the card then Client is not allowed to conduct a training session.
 
 Also each training has some attributes I want to track: which room was occupied and at which time.
+
 
 ## Reporting
 ### As a receptionist I want to download a monthly report (how much membership cards are added\expired\active and how much of capacity was loaded with work)
