@@ -17,7 +17,7 @@ To track membership card usages I need dates. So I will use a special object for
 This object represents some range of dates. It is used in training sessions and in reporting.
 
 ## Training Session
-This object represents a concept of a training session. It has a client, a room, and time boundaries.
+This object represents a concept of a training session. It has a client data and time boundaries.
 
 ## Report
 This object models the subset of training session which had taken place before the report has been created.
